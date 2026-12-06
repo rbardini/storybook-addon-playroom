@@ -3,7 +3,7 @@ import { type Options as ReactElementToJSXStringOptions } from 'react-element-to
 
 import { PARAM_KEY } from './constants'
 
-type Options = {
+export type Options = {
   url?: string
   code?: string
   disable?: boolean
@@ -11,7 +11,7 @@ type Options = {
   reactElementToJSXStringOptions?: ReactElementToJSXStringOptions
 }
 
-type Globals = {
+export type Globals = {
   codeUrl?: string
 }
 
